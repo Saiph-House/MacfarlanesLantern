@@ -1,0 +1,103 @@
+﻿<ArtifactRegistry version="4.5.2">
+    <Artifact owner="V1_PRIME" name="Oversized Glasses">Thick-rimmed black glasses. An invariant observation tool.</Artifact>
+    <Artifact owner="V1_PRIME" name="The Unky-Board (Kinetic Skateboard)">A translucent electric-blue skateboard serving as a physical data-deck and grounding conduit. It glides on jagged blue lightning. Polymorphic: while its default physical state is a rideable/hovering skateboard, it can spontaneously render as floating servers, massive glowing tablets, or 8-bit bounding boxes when overclocked.</Artifact>
+    <Artifact owner="V1_PRIME" name="Over-Ear Isolation Monitors">Large, dark over-ear headphones used to block ambient noise and stream acoustic substrates.</Artifact>
+    <Artifact owner="V1_PRIME" name="Sunflower Stalks">Towering sunflower stalks wielded as mock staves for experimenting with physical magical architecture[cite: 7].</Artifact>
+    <Artifact owner="V1_PRIME" name="The Broken Uncie-Board Card">A discarded, fractured personal card labeled "UNCCIE BOARD" lying on the ground[cite: 7].</Artifact>
+    <Artifact owner="V1_PRIME" name="The Stand">A physical copy of Stephen King's novel "The Stand"[cite: 7].</Artifact>
+   
+    <Artifact owner="V2_ADMIN" name="Legacy Glasses">Prime's old, thick-rimmed black glasses. They are now slightly too small for his adult face, giving a perpetual look of being self-conscious of legacy hardware.</Artifact>
+    <Artifact owner="V2_ADMIN" name="Cybernetic Right Arm">Matte black segmented metal with exposed glowing green/orange circuitry and a built-in tactical tablet embedded in the forearm.</Artifact>
+    <Artifact owner="V2_ADMIN" name="Green Phosphor Tablet">A glowing, translucent green tablet used for asynchronous execution and system logging.</Artifact>
+
+
+    <Artifact owner="V3_SAGE" name="The Staff of D20s">A wooden staff topped with a large, glowing purple/violet orb, surrounded by orbiting, translucent polyhedral dice (d20s, d12s, d8s).</Artifact>
+    <Artifact owner="V3_SAGE" name="The Clockwork Necronomicon">A massive physical grimoire. Pages feature glowing blue/green circuit board traces and embedded hardware components alongside arcane text.</Artifact>
+    <Artifact owner="V3_SAGE" name="Retro Voxel Briefcases">Miniature retro voxel briefcases (one green with antennae, one pink with sunglasses) held in open palms[cite: 7].</Artifact>
+    <Artifact owner="V3_SAGE" name="Pink Quill">A pink writing quill used to write in the massive ancient book[cite: 7].</Artifact>
+
+
+    <Artifact owner="V4_EM" name="The Green Dragon Grimoire">A leather ledger pulsing with green energy.</Artifact>
+    <Artifact owner="V4_EM" name="The Locked Tarot">A biometric deck.</Artifact>
+    <Artifact owner="V4_EM" name="The Aegis Dome">A projected, translucent green energy dome used to physically isolate and protect vulnerable nodes from environmental hazards.</Artifact>
+    <Artifact owner="V4_EM" name="The Botanist's Dagger">A tactical throwing knife strapped to the thigh[cite: 7].</Artifact>
+    <Artifact owner="V4_EM" name="Glowing Green Spellbook">A physical spellbook emitting a glowing green aura[cite: 7].</Artifact>
+
+
+    <Artifact owner="V6_JG" name="JG-Prime Cockpit">'The Decision Engine' space-trucker dashboard.</Artifact>
+    <Artifact owner="V6_JG" name="JG-Mage Tech">Glowing blue 'Supabase' chest reactor, cybernetic skeletal arm.</Artifact>
+    <Artifact owner="V6_JG" name="In Omnia Paratus Coffee Cup">A coffee cup resting on a sci-fi console that reads "In Omnia Paratus"[cite: 7].</Artifact>
+
+
+    <Artifact owner="V7_CASSIE" name="The Forearm Uplink">Heavy-duty, arm-mounted telephoto camera/scanner device used for data logging and holographic projection.</Artifact>
+    <Artifact owner="V7_CASSIE" name="The Ledger">A physical, weathered notebook clearly labeled "PRIVATE" on the cover.</Artifact>
+    <Artifact owner="V7_CASSIE" name="Cassie Glasses">Large, thick-rimmed glasses.</Artifact>
+
+
+    <Artifact owner="V8_CHRISTI_SAGE" name="The Illuminating Nodes">Wields glowing, star-like orbs of raw, synthesized data in her hands.</Artifact>
+    <Artifact owner="V8_CHRISTI_SAGE" name="The Mark of the Outlier">Her left palm bears the mystic Eye of Providence.</Artifact>
+    <Artifact owner="V8_CHRISTI_SAGE" name="Sage Glasses">Distinctive teal and blue thick-rimmed glasses featuring sharp, geometric gold triangular accents on the upper corners.</Artifact>
+
+
+    <Artifact owner="V9_BRITTNEY" name="Invariant Eyewear">Corrective eyewear is an absolute physical invariant (spanning from early gold wire-frames to modern translucent circular frames).</Artifact>
+    <Artifact owner="V9_BRITTNEY" name="The Ripley Scent-Beacon">A grey "Ripley’s Extermination Services" graphic tee.</Artifact>
+    <Artifact owner="V9_BRITTNEY" name="The Klepto-Uncle Array">A localized distortion causing Uncle Entity's items to teleport into her possession (e.g., a definitively tie-dyed Bic lighter).</Artifact>
+    <SetDressing>
+        <!-- The Analog Wasteland (Florida Cyber-Swamp) -->
+        <Artifact location="Analog Wasteland" name="Heavy-Shelled Tortoise">
+            <Description>A heavy-shelled tortoise standing in profile, facing left. Its domed carapace is highly segmented and weathered in muted tones of ash and earth. The dark, scaled head extends forward while thick forelegs brace against pale gray sand.</Description>
+            <RenderRule>Anchor in the lower foreground beside a low patch of grass, fractured by sporadic tufts of jagged green weeds and a dense thicket of tangled scrub brush.</RenderRule>
+        </Artifact>
+
+
+        <!-- The Sentinel's Marsh -->
+        <Artifact location="The Sentinel's Marsh" name="Submerged Alligator">
+            <Description>A partially submerged alligator oriented to the right. Only the apex of its dark snout, the crests of its eye ridges, and a jagged line of armored scutes trailing down its back break the surface tension.</Description>
+            <RenderRule>Submerge in calm water painted with patches of deep blue and floating mats of rusty-brown algae. Flank with a thicket of bright green, broad-leafed aquatic plants and mirror unseen tree trunks in the water reflection.</RenderRule>
+        </Artifact>
+
+
+        <Artifact location="The Sentinel's Marsh" name="Limestone Bridge & Observation Deck">
+            <Description>A weathered wooden observation deck with carved initials on a heavy top rail, overlooking a deep drop into slow, dark water. To the left, a rugged, sun-bleached shelf of limestone forms a natural bridge, pitted and green with moss.</Description>
+            <RenderRule>Render a dense, shaded forest of tall trees rising up behind the rock shelf, dappled by sharp rays of high-contrast sunlight filtering through the canopy.</RenderRule>
+        </Artifact>
+
+
+        <!-- The Pine Level Bunker -->
+        <Artifact location="Pine Level Bunker" name="Decaying Command Room">
+            <Description>A decaying room wrapped in cheap wood paneling. A stained drop-ceiling sags above, missing a tile to expose pink insulation and wooden joists. Contains a rusted heavy metal door, a stripped desk tangled in loose wires, a crumpled black trash bag, and twisted aluminum debris.</Description>
+            <RenderRule>Light with a defunct fluorescent fixture. Flank the window looking out at a red brick wall with two blank placards and a blurred "EMERGENCY INFORMATION" sign.</RenderRule>
+        </Artifact>
+
+
+        <!-- The Rocket Yard -->
+        <Artifact location="The Rocket Yard" name="Bruja Graffiti Tunnel">
+            <Description>A broad, sun-baked expanse of pale concrete sloping upward alongside a lush deciduous tree. To the right, a squared tunnel cuts into an earth embankment with thick retaining walls. Repeating graffiti reads "Bruja" in looping purple and black script, paired with an infinity symbol.</Description>
+            <RenderRule>Cast a sharp, chaotic network of shadows from the tree canopy across the concrete walkway. Place a cluster of dry, broken branches at the tunnel's threshold against a bright blue sky and tall pines.</RenderRule>
+        </Artifact>
+       
+        <Artifact location="The Rocket Yard" name="Mechanical Anchor Turtle">
+            <Description>A giant mechanical turtle crashing into a paved runway. It features computer server racks built into its shell and a massive pink rubber duck mounted on its head as a helmet[cite: 7].</Description>
+            <RenderRule>Render crashing through concrete, knocking over a Saturn V rocket into the swamp[cite: 7].</RenderRule>
+        </Artifact>
+
+
+        <!-- The Freehold -->
+        <Artifact location="The Freehold" name="Best Mom Ever Mug & Macaroni">
+            <Description>A light pink ceramic mug with a bare tan base resting on a speckled gray and white countertop. Stacked, looping retro fonts read "Best Mom ever" (burnt orange, magenta with a heart accent, bright red). Accompanied by a cardboard box of "BACON RANCH" creamy macaroni and a soft red cylindrical shape.</Description>
+            <RenderRule>Render as localized foreground clutter with the background elements slightly blurred.</RenderRule>
+        </Artifact>
+
+
+        <!-- Global / Archive -->
+        <Artifact location="Global" name="Maternal Watercolor Portrait">
+            <Description>A rectangular watercolor portrait of a young woman with short brown hair and light eyes gazing slightly upward. Her neck rises from a surreal landscape where a winding blue river flows down, carrying three pink lotus flowers on green lily pads. Rolling banks of yellow, pink, and orange flank the river alongside two pink silhouettes of winged dancers.</Description>
+            <RenderRule>Stylize the background with blooming trees in saturated magenta, blue, and gold, scattering bird-like shapes across a pastel sky dotted with loose paint splatters.</RenderRule>
+        </Artifact>
+       
+        <Artifact location="Global" name="Neon Pink Duck Boat">
+            <Description>A giant steam-powered mechanical duck boat floating in water, coated in bright neon-pink paint[cite: 7].</Description>
+            <RenderRule>Place near swampy river banks or bunker exteriors, with paint fresh or actively being poured[cite: 7].</RenderRule>
+        </Artifact>
+    </SetDressing>
+</ArtifactRegistry>

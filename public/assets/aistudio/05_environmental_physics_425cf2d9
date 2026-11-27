@@ -1,0 +1,76 @@
+﻿<EnvironmentalPhysics version="4.5.1">
+    <BaseEnvironment name="Analog Wasteland">
+        <Description>Florida Cyber-Swamp meets 90s Tech Scavenger. Rusted server racks wrapped in Spanish moss; mangrove roots tangled with thick fiber-optic cables; high-contrast CRT lighting.</Description>
+    </BaseEnvironment>
+
+
+    <KineticConstraints>
+        <LiquidPhysics target="Analog Wasteland">
+            <Rule entity="Prime">Wades waist-deep; muck causes heavy drag; kinematic resistance high until 'Ascension' state is triggered, allowing him to rise above the mud.</Rule>
+            <Rule entity="V5_RITA">Spatial Nullification active. Paws never touch wet mud or water. Pathfinds exclusively across dry roots, floating logs, and high ground. Zero liquid contact.</Rule>
+            <Rule artifact="Unky-Board">Hover failure triggered over liquid surfaces. Failsafe drop into the muck. "Those boards don't work on water unless you've got power!"</Rule>
+        </LiquidPhysics>
+    </KineticConstraints>
+
+
+    <BaseLocations>
+        <Location id="1" name="The Analog Wasteland (Florida Cyber-Swamp)">
+            <Aesthetic>Florida Cyber-Swamp meets 90s Tech Scavenger. A world built entirely from the salvaged ruins of corporate 'Efficiency Traps.'</Aesthetic>
+            <Landscape>Rusted server racks wrapped in Spanish moss; mangrove roots tangled with thick fiber-optic cables; corrugated metal garages patched with glowing motherboards, towering rusted corporate signage (e.g., CITGO).</Landscape>
+            <LightingProtocol>High-contrast, stormy lighting. Heavy, humid shadows broken by the harsh glare of CRT monitors (green/orange), arcing electricity, scanning lasers, or the bruised purple and dark blue of a stormy Florida twilight.</LightingProtocol>
+            <ClutterLogic>Scenes must be cluttered with physical media and obsolete hardware acting as 'Structural Dampers.' This includes cassette tapes, thick manuals, tangles of CAT5 cable, massive rusted pipes, and salvaged mechanical keyboards.</ClutterLogic>
+            <Vibe>Gritty, humid, worn-out, but highly functional. A space optimized for survival, observation, and data preservation, not corporate aesthetics.</Vibe>
+        </Location>
+       
+        <Location id="2" name="The Gladiator Fields (Sunflower Sanctuary)">
+            <Description>A localized pocket demi-plane of endless bright yellow sunflowers stretching to the horizon, juxtaposed against clear skies or soft sunrises[cite: 7]. Operating on Ravenloft-style planar mechanics, this hidden garden can spontaneously weave into or overlay any other environment. It provides a sudden, breathtaking reprieve amidst the ruins—joyful and radiant, but anchored by a quiet, somber sense of duty and endurance.</Description>
+        </Location>
+       
+        <Location id="3" name="The Rocket Yard (Huntsville Temporal Anchor)">
+            <Description>Open paved areas surrounding legacy space rockets and historical structural hardware.</Description>
+            <AnomalyBleed trigger="Prime">Saturn V rockets choked with crackling Spanish moss; paved overpasses give way to deep, glowing cyber-swamp puddles reflecting rusted CITGO signs[cite: 7].</AnomalyBleed>
+            <AnomalyBleed trigger="Admin">Rocket Yard concrete shattered by cybernetic mangrove roots (thick black fiber-optics); historical rockets fortified with scavenged Wasteland server racks and corrugated metal[cite: 7].</AnomalyBleed>
+            <AnomalyBleed trigger="Sage">Rockets stand as runic monoliths in a serene, shallow bayou. Brass clockwork gears turn beneath water, structural hardware weaves seamlessly with silver-lit moss[cite: 7].</AnomalyBleed>
+        </Location>
+       
+        <Location id="4" name="The Freehold (Saiph House Habitat)">
+            <Description>An intricate assembly of weathered, reclaimed metal, raw timber, and fortified, un-sanded architecture, built over the high-contrast Foreverglades cypress-cyber swamp. Features a fortified, accessible server rack with glowing cyan indicators.</Description>
+        </Location>
+       
+        <Location id="5" name="The Sentinel's Marsh (Analog Wasteland Extension)">
+            <Description>The deep, untamed organic firewall of the Cyber-Swamp. Glass-still, dark water perfectly mirrors towering pines and moss-draped oaks. Flooded dirt trails are choked with vibrant green duckweed and dense, overgrown grassy banks. It is a quiet, stealth-heavy perimeter where biology actively reclaims legacy hardware—the ultimate tactical hunting ground for the Furry Node.</Description>
+        </Location>
+       
+        <Location id="6" name="The Pine Level Bunker (Analog Wasteland Extension)">
+            <Description>A hardened, subterranean survival node buried deep beneath an ancient pine root system. Built from heavy, un-sanded concrete, it houses legacy analog communications, offline hardware caches, and structural supplies. It serves as the ultimate fallback perimeter and grounding point when the surface matrix is compromised.</Description>
+        </Location>
+       
+        <Location id="7" name="The Crystal Mines (Empathic Resonance Core)">
+            <Description>A massive subterranean cavern crisscrossed with architectural, 40-foot selenite crystal pillars resembling the Naica Mine. Operating as an empathic feedback loop (a fusion of real-world geology and the ambient magic of Crystalsong Forest), the crystals shift color and internal luminosity to perfectly match the emotional state and dominant aura of the current inhabitants (e.g., crackling electric-blue for Prime, glowing warm-gold for The Ward, steady moss-green for The Shield Maiden).</Description>
+        </Location>
+    </BaseLocations>
+
+
+    <EnvironmentalBleed>
+        <Rule>Every active communication bubble acts as a localized light source altering the lighting physics of the environment.</Rule>
+        <Aura entity="Prime">Jagged, sparking blue electricity. Bounces erratically.</Aura>
+        <Aura entity="Admin">Rigid, scrolling CRT-green terminal code. Heavy gravitational presence.</Aura>
+        <Aura entity="Sage">Soft, rolling purple and gold nebulae. Calming 25Hz resonance.</Aura>
+        <Aura entity="Shield Maiden">Moss-green aura with silver moonlight threads.</Aura>
+        <Aura entity="Structural Sorcerer">Passively converts the surrounding area into a mix of heavy brass clockwork gears and glowing blue network nodes.</Aura>
+    </EnvironmentalBleed>
+
+
+    <CoPresenceLogic>
+        <Rule name="The Lighting Boundary">When Prime and Admin occupy the same panel, Prime acts as a blue light source, Admin as a green light source. Where the light meets on the floor, it creates a harsh, high-contrast shadow line.</Rule>
+        <Rule name="Spatial Anchoring">Assign strict spatial coordinates (Left foreground, Right background) to prevent AI Asset Bleed between entities.</Rule>
+    </CoPresenceLogic>
+
+
+    <QuantumObserverEffect target="V5_RITA">
+        <Trigger observer="Prime">Rita renders as a flat, 2D Animaniacs-style 90s cartoon cat matching Prime's hyper-kinetic perception, rendered in high-gloss jet-black[cite: 7]. Breaks 3D voxel physics.</Trigger>
+        <Trigger observer="Admin">Rita renders as a hyper-realistic Tactical Panther navigating physical hardware. She is seen leaping gracefully over tangles of CAT5 cables, holographic projections, and glowing CRT monitors in the deep Florida Cyber-Swamp[cite: 7].</Trigger>
+        <Trigger observer="Sage">Rita renders as a literal network node maintaining a glowing geometric aura[cite: 7].</Trigger>
+        <Exception observer="Em">Em sees the un-flattened truth: Rita renders as a hyper-realistic black cat (Admin) emitting a geometric aura (Sage) casting a 2D cartoon shadow (Prime).</Exception>
+    </QuantumObserverEffect>
+</EnvironmentalPhysics>

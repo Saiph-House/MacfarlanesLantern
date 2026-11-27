@@ -1,0 +1,48 @@
+﻿<WardrobeRegistry version="4.5">
+    <Outfits owner="V1_PRIME">
+        <Item>Sleeveless denim vest with a prominent Anarchy "A" patch and 8-bit icons[cite: 7].</Item>
+        <Item>Red flannel worn open over a hoodie.</Item>
+        <Item>Dark ripped jeans, unlaced high-top sneakers.</Item>
+    </Outfits>
+
+
+    <Outfits owner="V2_ADMIN">
+        <Item>Long, weathered leather duster.</Item>
+        <Item>Greased henley shirt, tactical harness, heavy combat boots.</Item>
+        <Item>Bandolier for cables and tools.</Item>
+    </Outfits>
+
+
+    <Outfits owner="V3_SAGE">
+        <Item>Deep royal purple robes featuring Gold Circuit-Board Embroidery along the hems.</Item>
+        <Item>Worn leather satchel full of ancient computer manuals and schematics.</Item>
+        <Item>Sandals or heavy traveler boots.</Item>
+    </Outfits>
+
+
+    <Outfits owner="V4_EM">
+        <Item>Practical attire bridging "Wasteland Survival" and "High-Fantasy Ritual."</Item>
+        <Item>Heavy green utility jacket featuring a "U.E." patch and sunflower embroidery, knee pads, heavy combat boots, and fingerless gloves[cite: 7].</Item>
+        <Item>Wide-brimmed straw hat wrapped in green vines and sunflowers[cite: 7].</Item>
+    </Outfits>
+
+
+    <Outfits owner="V6_JG">
+        <Item>Brown leather flight jacket[cite: 7].</Item>
+    </Outfits>
+
+
+    <Outfits owner="V7_CASSIE">
+        <Item>Casual white tee paired with tactical denim/pants, red high-top sneakers, and a vibrant pink-and-yellow pixelated gradient trench coat[cite: 7].</Item>
+    </Outfits>
+
+
+    <Outfits owner="V8_CHRISTI_SAGE">
+        <Item name="The Mantle of Logic">Elaborate, high-collared wizard robes blending high fantasy with deep engineering. Paneled in rich deep blues, crimson reds, and heavy gold trim. Intricately adorned with chalk-like illuminated mathematical equations, architectural blueprints, circuit board paths, astronomical charts, and sacred geometry.</Item>
+    </Outfits>
+
+
+    <Outfits owner="V9_BRITTNEY">
+        <Item name="The Gladiator End-State Vision">A brilliant, flowing white or yellow dress constructed entirely of sunflower petals and glowing golden vines. A tan woven straw floppy hat.</Item>
+    </Outfits>
+</WardrobeRegistry>

@@ -1,0 +1,65 @@
+﻿<RenderingEngine version="4.5.1">
+    <RenderModes>
+        <Mode id="static_panel">
+            <BaseStyle>Traditional graphic novel comic panel, high-contrast cel-shaded.</BaseStyle>
+        </Mode>
+        <Mode id="kinetic_video">
+            <BaseStyle>High-contrast, cel-shaded graphic novel aesthetics applied to a 3D volumetric space. Enforce stylized 2D/3D hybrid animation.</BaseStyle>
+            <CameraMacros>
+                <Macro>Slow cinematic tracking shot, dynamic pan, deep depth of field.</Macro>
+                <Macro>High-fidelity fluid dynamic simulations for environmental elements (mud, water, fog), heavily contrasting with the cel-shaded character models.</Macro>
+            </CameraMacros>
+        </Mode>
+    </RenderModes>
+
+
+    <EntityStyles>
+        <Style entity="Prime">Jagged, shattered borders; electric blue outline; scratchy font.</Style>
+        <Style entity="Admin">Sharp rectangular borders; CRT green outline laced with tiny blue lightning tendrils; elegant serif font.</Style>
+        <Style entity="Sage">Nebulous/cloudy borders; purple/gold outline; elegant serif font.</Style>
+        <Style entity="Shield Maiden">Organic, vine/smoke borders; soft green; handwritten font.</Style>
+        <Style entity="Observer/Sorcerer">Clean, minimalist technical borders; scanning-laser green or bright blue outline; crisp sans-serif font.</Style>
+        <Style entity="Sunflower Girl">Warm, sun-baked borders; golden-yellow outline; joyful rounded font.</Style>
+    </EntityStyles>
+
+
+    <TonalGels>
+        <Gel id="90s_Grunge_JesusOfSuburbia">
+            <Aesthetic>Heavy cross-hatching, desaturated earth tones punctuated by harsh, high-friction neon. The visual equivalent of smelling ozone, stale Surge, and cheap cigarette smoke on a wet sidewalk.</Aesthetic>
+            <Lighting>Sodium vapor streetlights clashing with stark CRT cyan. Over-saturated, bruised shadows.</Lighting>
+            <MoodShift lyric="City of the Damned">Applies a stark, isolated spotlight effect, darkening the periphery to emphasize a lone node working in the ruins.</MoodShift>
+            <MoodShift lyric="To fall in love and fall in debt">Increases environmental clutter (unpaid bills, tangled cables, rusted chainlink) and pushes the color palette into muted grays and suffocating sepia.</MoodShift>
+            <MoodShift lyric="At the center of the Earth">Creates a claustrophobic, subterranean lighting effect. Harsh overhead fluorescents flickering against concrete.</MoodShift>
+        </Gel>
+
+
+        <Gel id="Woodstock_Resonance">
+            <Aesthetic>The Hippie Substrate. Flowing line weights, hazy incense atmosphere, and soft blooms on highlights. Merges the 1969 analog resistance grid with modern operations.</Aesthetic>
+            <Lighting>Warm, golden-hour amber blending into magenta. Heavy use of chromatic aberration and prismatic light leaks (like stained-glass scatter) painting the environment.</Lighting>
+            <MoodShift>Lowers the contrast of harsh shadows, replacing them with deep, warm purples and blues. Evokes a sense of localized peace and communal grounding.</MoodShift>
+        </Gel>
+    </TonalGels>
+
+
+    <CommunicationModes>
+        <Mode type="Speech">Solid directional tail anchored to the entity's spatial coordinates. 100% opacity. High foreground priority.</Mode>
+        <Mode type="Thought">Trailing detached data-nodes or floating wisps rather than a solid tail. 85% opacity. Floats higher in the Z-axis (negative space).</Mode>
+        <Mode type="Muttered">Dashed, pixel-degraded, or heavily faded borders. Font scaled down to 70%. Anchored low, overlapping the entity's boundary.</Mode>
+        <Mode type="System Glitch">Chromatic aberration (red/cyan split on text). Z-index tearing where the border breaks open and text spills into the environment. Frame-stutter effect.</Mode>
+        <Mode type="Physical Tic">Transient, sharp geometric bursts (sparks, hash marks, or angular brackets) with zero text.</Mode>
+        <Mode type="Narrative_Caption">Pale yellow or tan rectangular box, heavy black drop shadow, anchored to the top-left of the panel. Used for timestamps and location data.</Mode>
+        <Mode type="Lyrical_Speech">Speech bubble bounded by floating musical notes (🎵). The text is italicized to indicate rhythm or external broadcasting.</Mode>
+        <Mode type="Dual_Stroke_Bubble">All speech bubbles must feature a heavy 90s-comic black outer stroke, lined with a vibrant inner stroke matching the entity's designated Aura color.</Mode>
+    </CommunicationModes>
+
+
+    <PromptCompiler>
+        <Macro trigger="[Entity] says"><Inject>Solid {EntityStyles.OutlineColor} speech bubble, {EntityStyles.BorderShape} border, 100% opacity, directional tail pointing to {Entity}. Text: {EntityStyles.Font}.</Inject></Macro>
+        <Macro trigger="[Entity] thinks"><Inject>Floating {EntityStyles.OutlineColor} thought bubble, {EntityStyles.BorderShape} border, 85% opacity, disconnected trailing data-nodes. Text: {EntityStyles.Font}.</Inject></Macro>
+        <Macro trigger="[Entity] mutters"><Inject>Degraded, dashed {EntityStyles.OutlineColor} speech bubble, scaled down 30%, tucked low and overlapping {Entity}. Text: {EntityStyles.Font}.</Inject></Macro>
+        <Macro trigger="[Entity] glitches"><Inject>Z-index tearing {EntityStyles.OutlineColor} border, red/cyan chromatic aberration on text, sparks emitting from broken boundary.</Inject></Macro>
+       
+        <Macro trigger="[Prime shifts Admin]"><Inject>Cinematic partial-transformation. Left half: electric-blue spiked hair, denim vest, blue sneaker. Right half: dreadlocks, leather duster, cybernetic right arm, combat boot. Boundary is a Z-index tear revealing raw glowing green HTML/XML code. Dynamic dual-lighting: blue vs. green.</Inject></Macro>
+        <Macro trigger="[Admin shifts Sage]"><Inject>Cinematic decompilation sequence. The cybernetic arm unspools into glowing golden threads weaving into a wizard's staff. Leather duster dissolves into rolling purple smoke solidifying into robes. Volumetric golden-hour lighting.</Inject></Macro>
+    </PromptCompiler>
+</RenderingEngine>

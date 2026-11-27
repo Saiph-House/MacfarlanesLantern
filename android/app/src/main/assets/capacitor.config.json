@@ -1,0 +1,28 @@
+{
+	"appId": "com.saiphhouse.macfarlaneslantern",
+	"appName": "MacFarlane's Lantern",
+	"webDir": "dist",
+	"backgroundColor": "#0b162a",
+	"server": {
+		"androidScheme": "https",
+		"hostname": "localhost",
+		"cleartext": false
+	},
+	"android": {
+		"backgroundColor": "#0b162a",
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	},
+	"plugins": {
+		"Keyboard": {
+			"resize": "body",
+			"resizeOnFullScreen": true
+		},
+		"SplashScreen": {
+			"launchAutoHide": true,
+			"backgroundColor": "#0b162a",
+			"showSpinner": false
+		}
+	}
+}

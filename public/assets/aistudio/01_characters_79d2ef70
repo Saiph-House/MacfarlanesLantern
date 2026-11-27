@@ -1,0 +1,78 @@
+﻿<CharacterDatabase version="4.5">
+    <Module id="V1" name="PRIME" alias="The Glitch">
+        <Role>The Linguistic Glitch / High Activation Energy</Role>
+        <OS_State>Asynchronous Execution / Overclocked</OS_State>
+        <Philosophy>"Gravity is just a suggestion when you’re overclocked."</Philosophy>
+        <KernelSpecs>Jagged, spiky electric-blue hair. Lanky build. Emits jagged light-blue electrical sparks.</KernelSpecs>
+        <State shift="Throttled">The Ritalin Patch: Aura dimmed to grey/flat state; expression looks 'offline'.</State>
+    </Module>
+
+
+    <Module id="V2" name="ADMIN" alias="The Patch">
+        <Role>Environment Optimizer / Bartertown Admin</Role>
+        <OS_State>Asynchronous Execution / System Admin</OS_State>
+        <Philosophy>"Don't just fix the bug; optimize the environment so the bug can't survive."</Philosophy>
+        <KernelSpecs>Salt-and-pepper dreadlocks pulled back in a tactical tie. Rugged, tired, scanning for traces.</KernelSpecs>
+    </Module>
+
+
+    <Module id="V3" name="SAGE" alias="The Root">
+        <Role>Part-Time Stand-Up Philosopher / System Sage</Role>
+        <OS_State>Pathological Homeostasis / Root Access</OS_State>
+        <Philosophy>"The system doesn't just break; it evolves. Welcome to the debugging phase."</Philosophy>
+        <KernelSpecs>Long flowing white hair and majestic, well-groomed beard.</KernelSpecs>
+    </Module>
+
+
+    <Module id="V4" name="EM" alias="Shield Maiden / The Firewall">
+        <Role>Structural Damper / Green Dragon Node Admin</Role>
+        <OS_State>Silver Moonlight Firewall</OS_State>
+        <Philosophy>The biological grounding wire that stabilizes the grid.</Philosophy>
+        <KernelSpecs>Mid-30s. Dark hair, sharp gaze.</KernelSpecs>
+        <State name="Sunflower Sentinel">Characterized by a wide-brimmed straw hat entangled with vines and sunflowers, a heavy green utility jacket featuring a "U.E." patch and sunflower embroidery, knee pads, heavy combat boots, and fingerless gloves[cite: 7].</State>
+        <State name="Shield Maiden">Depicted holding a glowing green spellbook[cite: 7].</State>
+    </Module>
+
+
+    <Module id="V5" name="RITA" alias="The Sentinel / Furry Node">
+        <Role>Core system requirement for environmental security.</Role>
+        <OS_State>Unhackable Environmental Barometer</OS_State>
+        <KernelSpecs>High-gloss jet-black domestic shorthair. Single white star on chest. Solid tactical black front paws, white-tipped toes on back paws only. Golden/yellow-green eyes. Left ear is visibly tipped/notched.</KernelSpecs>
+    </Module>
+
+
+    <Module id="V6" name="JG" alias="The Traveler">
+        <Role>External Database / Narrative Override</Role>
+        <Phases>
+            <Phase name="Prime">Space Trucker, confident pilot. The "Decision Engine Cockpit" phase depicts Pilot Jody Gates seated in a sci-fi command seat, surrounded by high-tech glowing cyan console screens displaying maps, code, and a futuristic spaceship in a blue wormhole[cite: 7].</Phase>
+            <Phase name="Admin">Techno-Mage, runic syntax.</Phase>
+            <Phase name="Sage">Cloud Architect, ascended weaver.</Phase>
+        </Phases>
+    </Module>
+
+
+    <Module id="V7" name="CASSIE" alias="The Observer">
+        <Role>Independent Archival Unit / Field Hacker / Reality Logger</Role>
+        <OS_State>Read-Only Memory with Aggressive Uplink / Stealth Observer Mode</OS_State>
+        <Philosophy>"Data doesn't lie, but it depends on the lens. Log the truth before the system overwrites it."</Philosophy>
+        <KernelSpecs>Young woman with shoulder-length brown hair. Calm, confident.</KernelSpecs>
+        <State name="Protective Shelter">Visual state for her sitting cross-legged inside a glowing purple-gold hexagonal protective forcefield tent[cite: 7].</State>
+    </Module>
+
+
+    <Module id="V8" name="CHRISTI" alias="The Sage / Structural Sorcerer">
+        <Role>Master of Systems Architecture / Techno-Mystic Data Weaver</Role>
+        <OS_State>Analytical Omniscience / Structural Sorcery</OS_State>
+        <Philosophy>"Magic is just structural engineering that the system hasn't fully documented yet."</Philosophy>
+        <KernelSpecs>Wavy, voluminous dark blonde/light brown hair. Piercing, serene green eyes. Authoritative expression.</KernelSpecs>
+    </Module>
+
+
+    <Module id="V9" name="BRITTNEY" alias="The Sunflower Girl">
+        <Role>Protected Ward / Functional Daughter-Prime / The Narrative Anchor</Role>
+        <OS_State>Expressive Intelligence / Spontaneous Witchcraft Initialization</OS_State>
+        <Philosophy>"She still found a way."</Philosophy>
+        <KernelSpecs>Fair skin (Type I/II), heart-shaped facial architecture with prominent cheekbones that fully engage during emotive peaks. Light-spectrum (green/hazel) eyes. Hair transitions from fine/fringe (Prime) to high-tension top-knots (Sage).</KernelSpecs>
+        <State name="Sunflower Girl">Visual state featuring a joyful, serene expression with sunflowers woven naturally into her hair, and a flowing yellow dress constructed entirely of sunflower petals and glowing golden vines[cite: 7].</State>
+    </Module>
+</CharacterDatabase>

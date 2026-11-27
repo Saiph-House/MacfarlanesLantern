@@ -1,0 +1,6 @@
+{
+  "name": "MacFarlane's Lantern",
+  "description": "A relaxed 16-bit Scottish Highland isometric exploration RPG and adaptive natural-audio soundscape with full WCAG 2.2 AA accessibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

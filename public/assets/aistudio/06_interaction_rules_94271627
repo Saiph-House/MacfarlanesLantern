@@ -1,0 +1,46 @@
+﻿<InteractionRegistry version="4.5">
+    <GlobalProtocols>
+        <Protocol id="The_Coat_Protocol" target="Cassie">Wears a signature trench coat undergoing an active, progressive digitized gradient change. Originally vibrant yellow, each new render must show an increasing percentage of the coat covered in bright pink via a clean, digital, pixelated gradient shift (must look like a rendering update, not sloppy paint).</Protocol>
+       
+        <Protocol id="The_Perception_Filter" target="Cassie">Views the world through the lens of her own past. Whenever Cassie is in a scene with Uncle Entity, or rendering him from her POV, his appearance MUST be slightly, deliberately incorrect, blending him with figures from her memory.</Protocol>
+       
+        <Protocol id="The_Dante_Trigger" target="Brittney">System monitors her active presence via an audio-link to Bill Withers' "Ain't No Sunshine" (Dante's Inferno variant).</Protocol>
+       
+        <Protocol id="Spontaneous_Initialization" target="Brittney">Successfully bypassed firewalls to execute "White Witch" heritage code independently.</Protocol>
+       
+        <Protocol id="Adam_Savage_Protocol" target="JG">When JG enters the narrative, the system must trigger: "I reject your reality and substitute my own."</Protocol>
+       
+        <Protocol id="Grounding_Wire" target="Em">Never depicted near a Ouija board (restriction from unregulated inputs).</Protocol>
+    </GlobalProtocols>
+
+
+    <InteractionLogic>
+        <Rule type="Chaining" target="Same Entity">
+            <Behavior entity="Prime">Bubbles are chained together by wild, crackling arcs of blue electricity.</Behavior>
+            <Behavior entity="Admin">Bubbles are connected by rigid, 90-degree CRT circuit-board traces.</Behavior>
+            <Behavior entity="Shield Maiden">Bubbles sprout secondary vines that weave together into a canopy.</Behavior>
+        </Rule>
+        <Rule type="Collision" target="Cross-Entity">
+            <Behavior interaction="Prime vs. Admin">High-friction collision. Visual static and spark-showers emit. Prime's text vibrates; Admin's text rigidly autocorrects.</Behavior>
+            <Behavior interaction="Sage vs. Shield Maiden">Harmonious overlap. The vines naturally wrap around the nebulous purple borders.</Behavior>
+        </Rule>
+    </InteractionLogic>
+
+
+    <NegativeSpaceDebugger active_node="Sentinel_Rita">
+        <DiagnosticProtocols>
+            <Trigger event="Corporate Beige Injection">
+                <SomaticResponse>The Sentinel hisses at the monitor.</SomaticResponse>
+                <BugReport>Fix: Force-inject "Rusted, asymmetrical, hand-drawn comic panel borders" into negative prompt.</BugReport>
+            </Trigger>
+            <Trigger event="Dropped Environmental Bleed">
+                <SomaticResponse>The Sentinel stares intently at a blank corner.</SomaticResponse>
+                <BugReport>Fix: Increase environmental lighting weight. Append: "Volumetric lighting, local light source emitting from text box."</BugReport>
+            </Trigger>
+            <Trigger event="Entity Bleed (Temporal Paradox)">
+                <SomaticResponse>The Sentinel swats tactically at the screen.</SomaticResponse>
+                <BugReport>Fix: Isolate character weights. Apply strict spatial separation.</BugReport>
+            </Trigger>
+        </DiagnosticProtocols>
+    </NegativeSpaceDebugger>
+</InteractionRegistry>
